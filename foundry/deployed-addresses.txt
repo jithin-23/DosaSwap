@@ -1,0 +1,17 @@
+#1  BNB
+  Factory deployed at: 0x638B6c9f461d4474A20c1231AcD016B09fCD7235
+  Router deployed at: 0x70630a260b07c2b166766317cDfAC056B39f0380
+  WBNB (testnet) used: 0xae13d989daC2f0dEbFf460aC112a837C89BAa7cd
+
+
+#2 amoy  
+  WMATIC deployed at: 0x638B6c9f461d4474A20c1231AcD016B09fCD7235
+  Factory deployed at: 0x70630a260b07c2b166766317cDfAC056B39f0380
+  Router deployed at: 0x6F9dd788AD5D21b6cCA527A8E0068F9b50b3F4e7
+
+  TokenA deployed at: 0x60018E6c83Cb668612616694c1EE0E21ee2F3B2d
+  TokenB deployed at: 0x536eba7B196AbC14f75B6d1EA7B7a2d55eB6b41b
+
+  VadaToken deployed at: 0x24958046C226Ed5Ea049C271b2bc6C50f0d1ff66
+  MasterChef deployed at: 0xA26001B5901fA8f9a356b84eD06f9615a51d1dc1
+  Ownership of VadaToken transferred to MasterChef

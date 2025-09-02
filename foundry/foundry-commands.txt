@@ -1,0 +1,6 @@
+forge build
+forge test
+
+forge script script/Deploy.s.sol:DeployScript  
+forge script script/Deploy.s.sol:DeployScript --rpc-url amoy
+forge script script/Deploy.s.sol:DeployScript --rpc-url amoy --broadcast

@@ -1,0 +1,15 @@
+# Environment variables
+.env
+
+# Keystore files (if used)
+keystore/
+
+# Foundry build artifacts and cache
+cache/
+out/
+
+# Anvil logs
+anvil.log
+
+# Dependency specific ignores (e.g., if using Node.js for frontend)
+node_modules/

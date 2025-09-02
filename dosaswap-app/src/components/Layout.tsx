@@ -1,0 +1,16 @@
+import { Outlet } from "react-router-dom"
+import Navbar from "./Navbar"
+
+export default function Layout() {
+  return (
+    <div className="flex flex-col min-h-screen bg-gray-50">
+      {/* Top Navbar */}
+      <Navbar />
+
+      {/* Main content from child routes */}
+      <main className="flex-1 p-6">
+        <Outlet />
+      </main>
+    </div>
+  )
+}
